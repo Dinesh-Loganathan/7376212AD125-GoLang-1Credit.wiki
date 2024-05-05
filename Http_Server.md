@@ -1,3 +1,13 @@
+##Create a http_server directory in the VS code application.
+## In that directory Create a file named as "main.go"
+
+### Run the comand in that http_server directory "go mod init hellogohttp/m/v2" to create a mod file.
+
+![image](https://github.com/Dinesh-Loganathan/7376212AD125-GoLang-1Credit/assets/114507602/5e71d896-9d54-42e0-a272-53f17c0a35ab)
+
+
+### In "main.go"
+
 package main
 
 import (
@@ -31,3 +41,7 @@ func main() {
 }
 
 ![image](https://github.com/Dinesh-Loganathan/7376212AD125-GoLang-1Credit/assets/114507602/c155d6f2-cf2c-41f7-86d6-899d2a41232e)
+
+
+![image](https://github.com/Dinesh-Loganathan/7376212AD125-GoLang-1Credit/assets/114507602/3e10ac75-3593-4515-ac1d-cf4ac06b5f55)
+
