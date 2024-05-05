@@ -1,4 +1,4 @@
-### Create a http_server directory in the VS code application.
+# Create a http_server directory in the VS code application.
 ## In that directory Create a file named as "**main.go**"
 
 ### Run the comand in that http_server directory "**go mod init hellogohttp/m/v2**" to create a mod file.
