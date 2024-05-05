@@ -9,7 +9,7 @@
 ### In "main.go" file:
 
 ```
-*We want to declare the package.
+//We want to declare the package.
 //package decleration:
 
 package main
