@@ -30,4 +30,4 @@ func main() {
 	}
 }
 
-![image](https://github.com/Dinesh-Loganathan/7376212AD125-GoLang-1Credit/assets/114507602/397f28ec-afb3-4a10-8ef8-57b836658cd1)
+![image](https://github.com/Dinesh-Loganathan/7376212AD125-GoLang-1Credit/assets/114507602/c155d6f2-cf2c-41f7-86d6-899d2a41232e)
